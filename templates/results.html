@@ -1,0 +1,13 @@
+ {% extends "base.html" %}
+{% block content %}
+<h4>Election Results</h4>
+<table class="table">
+  <thead><tr><th>Party</th><th>Votes</th></tr></thead>
+  <tbody>
+    {% for r in results %}
+      <tr><td>{{ r['party'] }}</td><td>{{ r['votes'] }}</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}
+
